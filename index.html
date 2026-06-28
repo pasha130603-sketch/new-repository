@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>5.9</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+</style>
 </head>
 <body>
     <main class="main">
@@ -15,11 +18,78 @@
             <img src="./logo.svg" alt="logo.svg" class="logo">
         </section>
         <section class="words">
-          <div>
+        <div class="text1">
             <h1>Get iintoo it today</h1>
-            <h2>there is no charge or obligation upon registration<h2>
-         
+            <p>There is no charge or obligation upon registration.</p>
+        </div>
+        <div class="facelink">
+        <div class="regis1">
+          <button class="buttonf">
+            <img src="./facebook.svg" alt="facebook.logo" class="facebook">
+        <a href="https://www.facebook.com/reg/?locale=ru_RU" style="text-decoration: none;" class="anton" target="_blank"><span class="facetext">Register with Facebook</span></a>
+      </button>
+       </div>
+       <div class="regis2"></div>
+       <button class="buttonl">
+        <img src="./linkedin.svg" alt="linkedin.logo" class="linkedin">
+<a href="https://www.linkedin.com/signup?_l=ru" style="text-decoration: none;" class="masha" target="_blank"><span class="linktext">Register with LinkedIn</span></a>
+      </button>
+       </div>
+       <div class="ortext">
+        <span>OR</span>
+       </div>
+       <div class="emailcell">
+       <div class="HMU">
+        <form>
+            <label for="email" class="a1">email</label>
+            <input type="email" id="email" name="user_email" placeholder="givememoney@icloud.com" required>
+        </form>
+        </div>
+        <div class="celly">
+        <form>
+            <label for="phone" class="a2">phone</label>
+            <input type="number" id="phone" required>
+        </form>
+       </div>
+       </div>
+       <br><br>
+       <div class="text2">
+        <h1>What type of investor are you?</h1>
+        <p>Select the type of investor you are below.</p>
+       </div>
+       <div class="radio">
+            <div class="Individual">
+              <input type="radio" id="individual" name="money" value="Individual">
+             <label for="individual" class="indi1">Individual</label> 
+            </div>
+            <div class="Business">
+             <input type="radio" id="Business" name="money" value="Business">
+              <label for="Business" class="busi1">Business</label> 
+            </div>
+             <div class="IRA">
+              <input type="radio" id="IRA" name="money" value="IRA">
+               <label for="IRA" class="IRA2">IRA</label> 
+            </div>
+            <div class="Trust">
+              <input type="radio" id="Trust" name="money" value="Trust">
+               <label for="Trust" class="trust2">Trust</label>   
+            </div> 
           </div>
+         <div class="text3">
+            <h2>I am a natural person investing on my
+                own behalf as a sole owner,joint tenant,
+                or tenant in common.
+            </h2>
+        </div> 
+        <div class="checkbox">
+            <input type="checkbox" id="checkbox" name="checkbox" value="checkbox">
+            <label for="checkbox" class="checkbox2">I agree to the terms and receiving notifications from iintoo <a href="#">View full terms</a></label>
+        </div>
+        <div class="create">
+        <input type="button" id="button" name="button" value="Create Account"> 
+        </div>
+       </div>
+
         </section>
      </article>
     </main>
